@@ -6,10 +6,10 @@
   "last_ok": "2026-12-16"
  },
  "https://info.hub.brussels/en/guide/subsidies-entrepreneurs/external-consulting": {
-  "failures": 1,
+  "failures": 0,
   "hash": "5ad5c57bce37badf",
-  "last_error": "ConnectTimeout: timed out",
-  "last_ok": "2026-12-14"
+  "last_error": null,
+  "last_ok": "2026-12-16"
  },
  "https://research.kuleuven.be/en/research-funding/support/calls/vlaio-bm-im": {
   "failures": 0,
@@ -24,13 +24,13 @@
   "last_ok": "2026-12-16"
  },
  "https://vlaio.be/kmo-portefeuille": {
-  "failures": 21,
+  "failures": 22,
   "last_error": "HTTP 403"
  },
  "https://wallonie.be/fr/demarches/sinformer-sur-les-cheques-entreprises": {
-  "failures": 0,
+  "failures": 1,
   "hash": "b007e2f32c204062",
-  "last_error": null,
+  "last_error": "ConnectTimeout: timed out",
   "last_ok": "2026-12-16"
  },
  "https://www.biovia.be/vlaio-funding": {
@@ -52,7 +52,7 @@
   "last_ok": "2026-12-16"
  },
  "https://www.innoviris.brussels/program/feasibility-studies": {
-  "failures": 21,
+  "failures": 22,
   "last_error": "HTTP 403"
  },
  "https://www.innoviris.brussels/program/joint-rd-project-call": {
@@ -74,47 +74,47 @@
   "last_ok": "2026-12-16"
  },
  "https://www.vlaio.be/nl/nieuws/geen-nieuwe-indieningen-mogelijk-voor-kmo-groeisubsidie": {
-  "failures": 21,
+  "failures": 22,
   "last_error": "HTTP 403"
  },
  "https://www.vlaio.be/nl/nieuws/hervorming-kmo-portefeuille-vanaf-1-februari-2026-enkel-nog-advies-voor-cybersecurity": {
-  "failures": 21,
+  "failures": 22,
   "last_error": "HTTP 403"
  },
  "https://www.vlaio.be/nl/nieuws/hervorming-van-de-investeringsaftrek-vanaf-1-januari-2025": {
-  "failures": 21,
+  "failures": 22,
   "last_error": "HTTP 403"
  },
  "https://www.vlaio.be/nl/subsidies-financiering/innovatieve-starterssteun/wat-houdt-innovatieve-starterssteun": {
-  "failures": 21,
+  "failures": 22,
   "last_error": "HTTP 403"
  },
  "https://www.vlaio.be/nl/subsidies-financiering/subsidiedatabank/gewijzigde-maatregelen": {
-  "failures": 21,
+  "failures": 22,
   "last_error": "HTTP 403"
  },
  "https://www.vlaio.be/nl/subsidies-financiering/subsidiedatabank/innovatieaftrek": {
-  "failures": 21,
+  "failures": 22,
   "last_error": "HTTP 403"
  },
  "https://www.vlaio.be/nl/subsidies-financiering/subsidiedatabank/maatregelen/onderzoeksproject-subsidie-voor-innovatie": {
-  "failures": 21,
+  "failures": 22,
   "last_error": "HTTP 403"
  },
  "https://www.vlaio.be/nl/subsidies-financiering/subsidiedatabank/maatregelen/ontwikkelingsproject-subsidie-voor-innovatie": {
-  "failures": 21,
+  "failures": 22,
   "last_error": "HTTP 403"
  },
  "https://www.vlaio.be/nl/subsidies-financiering/subsidiedatabank/maatregelen/strategische-transformatiesteun": {
-  "failures": 21,
+  "failures": 22,
   "last_error": "HTTP 403"
  },
  "https://www.vlaio.be/nl/subsidies-financiering/subsidiedatabank/maatregelen/tax-shelter-voor-startende-ondernemingen": {
-  "failures": 21,
+  "failures": 22,
   "last_error": "HTTP 403"
  },
  "https://www.vlaio.be/nl/subsidies-financiering/subsidiedatabank/maatregelen/vrijstelling-doorstorting-bedrijfsvoorheffing-voor-onderzoekers": {
-  "failures": 21,
+  "failures": 22,
   "last_error": "HTTP 403"
  },
  "https://www.wallonie-entreprendre.be/en/news/funding/": {
@@ -125,33 +125,33 @@
   "last_ok": "2026-12-16"
  },
  "https://www.wallonie.be/fr/demarches/139046": {
-  "failures": 0,
+  "failures": 1,
   "hash": "c8f46c72ddd08375",
-  "last_error": null,
+  "last_error": "ConnectTimeout: timed out",
   "last_ok": "2026-12-16"
  },
  "https://www.wallonie.be/fr/demarches/144123": {
-  "failures": 0,
+  "failures": 1,
   "hash": "7e28173c468c4fec",
-  "last_error": null,
+  "last_error": "ConnectTimeout: timed out",
   "last_ok": "2026-12-16"
  },
  "https://www.wallonie.be/fr/demarches/144189": {
-  "failures": 0,
+  "failures": 1,
   "hash": "21d51e697517c9c3",
-  "last_error": null,
+  "last_error": "ConnectTimeout: timed out",
   "last_ok": "2026-12-16"
  },
  "https://www.wallonie.be/fr/demarches/144224": {
-  "failures": 0,
+  "failures": 1,
   "hash": "1e0e91262d0a8297",
-  "last_error": null,
+  "last_error": "ConnectTimeout: timed out",
   "last_ok": "2026-12-16"
  },
  "https://www.wallonie.be/fr/demarches/repondre-un-appel-projets-dun-pole-de-competitivite": {
-  "failures": 0,
+  "failures": 2,
   "hash": "353a79a182ca5240",
-  "last_error": null,
+  "last_error": "ConnectTimeout: timed out",
   "last_ok": "2026-12-16"
  }
 }
